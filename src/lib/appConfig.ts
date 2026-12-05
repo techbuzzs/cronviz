@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "34",
+  APP_SLUG: "cronviz",
+  APP_NAME: "Cron Parser & Timezone Schedule",
+  APP_SHORT_NAME: "CronViz",
+  APP_TAGLINE: "Validate cron expressions and preview ten runs in UTC, India, and US Eastern time.",
+  CATEGORY: "dev",
+  DEFAULT_THEME: "terminal-dark" as Theme,
 };
